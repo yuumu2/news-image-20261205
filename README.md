@@ -1,10 +1,10 @@
-# One Day in 15 Stories - Saturday 5 December 2026
+# Saturday 5 December 2026
 [![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/yuumu2/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
 [![reward](https://make.fun/badge/news-image-20261205/yuumu2/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
-This Saturday edition packs 15 headlines into a single square news poster. Four figures lead into the story grid, and numbered pins tie the grid to a world map. The UTC timeline follows the reporting and events through the day. Source labels, reliability chips, and a date check show what made the edition and what fell outside it.
+This square front page brings together 15 stories from Saturday, 5 December 2026. Each story number matches a pin on the world map. The UTC timeline identifies selected events and publication times, and the date check names stories left out of the edition because they belong to another day.
 
-Run `python3 main.py` with Pillow and DejaVu Sans installed. It writes `/output/entry.png` by default, or `entry.png` under `MAKEFUN_OUTPUT_DIR` when set. Add `--jpeg entry_image.jpg` to export the checked-in preview from the same render.
+Run `python3 main.py` with Pillow and the system DejaVu fonts installed to write `/output/entry.png`. Set `MAKEFUN_OUTPUT_DIR` to use a different output directory. Add `--jpeg entry_image.jpg` to regenerate the repository preview from the same render.
 
 [View the competition on make.fun](https://make.fun/bounty/news-image-20261205)
