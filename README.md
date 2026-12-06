@@ -3,6 +3,8 @@
 [![rank](https://make.fun/badge/news-image-20261205/yuumu2/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
 [![reward](https://make.fun/badge/news-image-20261205/yuumu2/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
-One Day in 15 Stories sums up Saturday 5 December 2026's world news in one programmatically generated image: a broadsheet-style poster with a big-numbers strip, six lead cards, nine smaller cards, a dot-matrix world map with numbered pins, a timeline of the day, a trust legend, and a forensic DATE CHECK box naming the earlier stories that were left out. Run `python3 main.py` to write the entry image to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR/entry.png`); `poster.py` is the Pillow program that generated the image from the verified Saturday news pool.
+This Saturday edition packs 15 headlines into a single square news poster. Four figures lead into the story grid, and numbered pins tie the grid to a world map. The UTC timeline follows the reporting and events through the day. Source labels, reliability chips, and a date check show what made the edition and what fell outside it.
+
+Run `python3 main.py` with Pillow and DejaVu Sans installed. It writes `/output/entry.png` by default, or `entry.png` under `MAKEFUN_OUTPUT_DIR` when set. Add `--jpeg entry_image.jpg` to export the checked-in preview from the same render.
 
 [View the competition on make.fun](https://make.fun/bounty/news-image-20261205)
